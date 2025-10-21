@@ -1,0 +1,60 @@
+# Project requirements derived from source code imports
+# Target Python version: 3.13 (all packages and versions selected for Python 3.13 compatibility)
+# Notes:
+# - PyTorch (torch) wheels vary by platform/CUDA. Adjust as needed for your environment.
+# - Versions are minimums known or expected to support Python 3.13 as of 2025; newer versions should also work.
+
+# Core scientific stack
+numpy>=2.2.0
+pandas>=2.3.0
+scipy>=1.15.0
+scikit-learn>=1.6.0
+statsmodels>=0.14.4
+
+# Visualization
+matplotlib>=3.9.0
+seaborn>=0.13.2
+plotly>=5.20.0
+
+# General utilities
+requests>=2.32.3
+tqdm>=4.66.0
+humanize>=4.9.0
+PyYAML>=6.0.2
+omegaconf>=2.3.0
+optuna>=3.6.0
+
+# PyTorch ecosystem
+torch>=2.5.0
+pytorch-lightning>=2.4.0
+torchmetrics>=1.4.0
+pytorch-optimizer>=2.12.0
+
+# Forecasting libraries (Nixtla and others)
+datasetsforecast>=0.0.10
+statsforecast>=1.7.3
+neuralforecast>=1.7.2
+u8darts>=0.30.0
+
+# Feature engineering / numerical
+numba>=0.61.0
+window-ops>=0.0.15
+pymannkendall>=1.4.3
+
+# Gradient boosting and ML extras
+xgboost>=2.2.0
+lightgbm>=4.4.0
+catboost>=1.2.5
+
+# Imputation / plotting extras
+fancyimpute>=0.7.0
+missingno>=0.5.2
+
+# Distributions / flows
+cpflows>=0.2.0
+
+# Data access
+kaggle>=1.6.14
+
+# Optional profiling
+vmprof>=0.4.17
